@@ -1,0 +1,7 @@
+/* Q21: Display month and days using switch. */
+#include <stdio.h>
+
+int main() {
+    int n; scanf("%d",&n); switch(n){case 1:puts("January, 31 days");break;case 2:puts("February, 28 days");break;case 3:puts("March, 31 days");break;case 4:puts("April, 30 days");break;case 5:puts("May, 31 days");break;case 6:puts("June, 30 days");break;case 7:puts("July, 31 days");break;case 8:puts("August, 31 days");break;case 9:puts("September, 30 days");break;case 10:puts("October, 31 days");break;case 11:puts("November, 30 days");break;case 12:puts("December, 31 days");break;default:puts("Invalid");}
+    return 0;
+}
